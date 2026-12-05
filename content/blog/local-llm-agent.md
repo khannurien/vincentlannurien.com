@@ -4,7 +4,7 @@ hide_title: false
 
 title: "Local LLM agent using llama.cpp and OpenCode"
 date: 2026-04-20T11:59:08Z
-updatedAt: 2026-12-05T17:41:20Z
+updatedAt: 2026-12-05T17:55:32Z
 
 tags:
   - "llm"
@@ -88,8 +88,6 @@ version = 1
 ; llama.cpp router presets: Qwen4-35B-A3B (Unsloth UD-IQ4_XS) on an RTX 4070 Super (12 GB VRAM)
 ; Host: 32 GB RAM, llama.cpp in WSL2 with .wslconfig memory=26GB.
 ; Needs mainline llama.cpp from Dec 3 2026 or later (PR #33626, qwen4_moe support).
-; Launch:
-;   llama-server --models-preset ~/.config/llama.cpp/models.ini --models-max 1 --host 127.0.0.1 --port 8080
 ; Section names become the model IDs clients request ("model": "qwen4").
 ;
 ; Models download to ~/.cache/llama.cpp (WSL ext4). Never point LLAMA_CACHE at /mnt/c.
@@ -147,6 +145,12 @@ presence-penalty = 0.0
 ; Default effort is "high". Valid: xhigh, high, low, off ("medium" is rejected).
 ; OpenCode sets effort per agent via variants, so leave this commented.
 ; chat-template-kwargs = {"reasoning_effort": "low"}
+```
+
+Start llama.cpp with the configuration:
+
+```sh
+./build/bin/llama-server --models-preset models.ini --host 127.0.0.1 --port 8080
 ```
 
 ## OpenCode
@@ -254,4 +258,3 @@ This OpenCode shortcut conflicts with VS Code's command palette. Open `keybindin
     "command": "-workbench.action.quickOpen",
   },
 ```
-
