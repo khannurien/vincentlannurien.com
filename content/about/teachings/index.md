@@ -6,7 +6,7 @@ hide_tags: true
 
 title: "Teachings"
 date: "2025-01-24T12:02:15+02:00"
-updatedAt: 2026-08-18T13:07:55Z
+updatedAt: 2026-12-06T15:08:45Z
 
 tags:
   - "work"
@@ -29,4 +29,4 @@ I have taught the following classes at [ENSTA](https://www.ensta.fr/) (formerly 
 - Systèmes d'exploitation (*1A ingénieur*) :
   - Partie *Administration GNU/Linux* : [[TP](/labs/linux/introduction-administration-linux/)]
 
-I also provide various [guides](/guides/) for classes and projects, also written in French.
+I also wrote a couple of guides for classes and projects, also in French: [Développer en local avec Docker](/blog/developpement-local-docker/) and [Un serveur avec Docker](/blog/serveur-docker/).

@@ -24,12 +24,6 @@ pluralizeListTitles = false
 
 [menu]
   [[menu.main]]
-    identifier = "guides"
-    name = "📓 Guides"
-    pre = "/doc"
-    url = "/guides/"
-    weight = "1"
-  [[menu.main]]
     identifier = "labs"
     name = "🧑‍🔬 Labs"
     pre = "/labs"
