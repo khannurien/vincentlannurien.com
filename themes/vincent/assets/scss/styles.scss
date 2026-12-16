@@ -25,22 +25,17 @@ $font-mono: "Fantasque Sans Mono", monospace;
 $content-width: 45rem;
 $gutter-gap: 1rem;
 
-/*
- * Inspired by true events
- * https://www.jonoalderson.com/conjecture/its-time-for-modern-css-to-kill-the-spa/
- */
-@view-transition {
-  navigation: auto;
-}
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
 
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation: fade 0.3s ease both;
-}
-
-@keyframes fade {
-  from { opacity: 0; }
-  to   { opacity: 1; }
+  /* Keep the browser's complementary fade-out and fade-in animations. */
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 180ms;
+    animation-timing-function: ease-out;
+  }
 }
 
 /*
@@ -1921,10 +1916,6 @@ footer .bye a {
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
-  }
-
-  @view-transition {
-    navigation: none;
   }
 }
 
