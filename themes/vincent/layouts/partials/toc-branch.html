@@ -13,7 +13,7 @@
 <ol class="toc-list toc-list-{{ $level }}">
   {{- range .headings }}
   <li class="toc-item">
-    <a class="toc-link" href="#{{ .ID }}">{{ .Title | plainify }}</a>
+    <a class="toc-link" href="#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a>
     {{- if lt $level $depth }}
       {{- with .Headings }}
         {{- partial "toc-branch.html" (dict "headings" . "level" (add $level 1) "depth" $depth) -}}
