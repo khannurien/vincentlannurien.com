@@ -12,8 +12,9 @@
 	},
 	"runArgs": ["--network=host"],
 
-	// Enable the pre-commit hook that stamps updatedAt on modified content.
-	"postCreateCommand": "git config core.hooksPath .githooks"
+	// Enable the pre-commit hook that stamps updatedAt on modified content,
+	// and install Dart Sass (Hugo's toCSS needs a `sass` binary on PATH).
+	"postCreateCommand": "git config core.hooksPath .githooks && bash .devcontainer/install-dart-sass.sh"
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},

@@ -5,7 +5,7 @@ math: true
 
 title: "Objets connectés et robotique"
 date: "2025-09-05T15:13:37+02:00"
-updatedAt: 2026-10-15T08:17:33Z
+updatedAt: 2026-12-16T16:19:21Z
 
 tags:
   - "UBO"
@@ -53,6 +53,7 @@ Le schéma de câblage est dans `schematics/sketches/Robot_Schema_completed.fzz`
   - Installer l'extension pour VS Code : "*Dev Containers*"
 
     ![](./images/vscode-devcontainers.png)
+
 - On télécharge l'archive du projet depuis Moodle et on la décompresse :
 
   ```sh
@@ -61,19 +62,19 @@ Le schéma de câblage est dans `schematics/sketches/Robot_Schema_completed.fzz`
 
 - On initialise l'environnement logiciel. Ces étapes devront être réalisées **à chaque TP** :
 
-    - On utilisera un conteneur de développement. Sur les machines du département, il faut exécuter une première fois la commande `docker` pour initialiser le *daemon* :
+  - On utilisera un conteneur de développement. Sur les machines du département, il faut exécuter une première fois la commande `docker` pour initialiser le *daemon* :
 
-      ```sh
-      docker
-      ```
+    ```sh
+    docker
+    ```
 
-    - Ouvrir le projet dans VS Code :
-    
-      ```sh
-      code rubo-smol/
-      ```
+  - Ouvrir le projet dans VS Code :
+  
+    ```sh
+    code rubo-smol/
+    ```
 
-    - Rouvrir le projet dans le conteneur (<kbd>Ctrl</kbd> + <kbd>P</kbd> > "*Reopen in Container*")
+  - Rouvrir le projet dans le conteneur (<kbd>Ctrl</kbd> + <kbd>P</kbd> > "*Reopen in Container*")
 
 ### Déroulé
 
@@ -125,30 +126,30 @@ Le schéma de câblage est dans `schematics/sketches/Robot_Schema_completed.fzz`
 9. Écrire la mission 1, arrêt devant un obstacle.
     - Lire d'abord `Robot::update()` dans `robot/Robot.h` : à chaque tour, il actualise les capteurs, lit les commandes, puis appelle `mission()`.
     - `{"mission":1}` ne fait pas avancer le robot ! La mission arrête seulement un mouvement en cours en cas d'obstacle.
-   - Dans `Robot.h`, remplacer `MISSION_NAMES = ""` par `MISSION_NAMES = "obstacle"`.
-   - Dans le `switch` de `mission()`, ajouter `case 1: stopAtObstacle(); break;` après `case 0`.
-   - Toujours **dans la classe `Robot`**, près de `mission()`, commencer la méthode suivante :
+    - Dans `Robot.h`, remplacer `MISSION_NAMES = ""` par `MISSION_NAMES = "obstacle"`.
+    - Dans le `switch` de `mission()`, ajouter `case 1: stopAtObstacle(); break;` après `case 0`.
+    - Toujours **dans la classe `Robot`**, près de `mission()`, commencer la méthode suivante :
 
-     ```cpp
-     void stopAtObstacle() {
-       if (!front.valid()) return; // ne pas utiliser une mesure absente
-       // À compléter : si front.distanceMm() n'est pas sous 150 mm, retourner.
-       // À compléter : si aucune roue n'avance, retourner.
-       // À compléter : arrêter le mouvement et signaler sa fin.
-     }
-     ```
+      ```cpp
+      void stopAtObstacle() {
+        if (!front.valid()) return; // ne pas utiliser une mesure absente
+        // À compléter : si front.distanceMm() n'est pas sous 150 mm, retourner.
+        // À compléter : si aucune roue n'avance, retourner.
+        // À compléter : arrêter le mouvement et signaler sa fin.
+      }
+      ```
 
       - `front.distanceMm()` donne la distance en millimètres.
       - `motors.left()` et `motors.right()` donnent des vitesses signées (positive = marche avant).
       - Pour la dernière ligne, chercher comment `enforceSafety()` arrête les roues, désarme `_hasDeadline` et envoie une télémétrie `done`.
       - On utilise `drive()` pour **démarrer** un mouvement avec une échéance ; ici on veut arrêter celui qui est en cours. La méthode doit retourner tout de suite, sans boucle d'attente.
-   
-   - Compiler avec `python3 tools/build.py` ; corriger les erreurs avant de charger avec `python3 tools/build.py --flash`. Poser d'abord le robot sur un support, roues en l'air. Dans la console, envoyer :
 
-      ```json
-      {"mission": 1}
-      {"left": 200, "right": 200, "duration": 3000}
-      ```
+      - Compiler avec `python3 tools/build.py` ; corriger les erreurs avant de charger avec `python3 tools/build.py --flash`. Poser d'abord le robot sur un support, roues en l'air. Dans la console, envoyer :
+
+        ```json
+        {"mission": 1}
+        {"left": 200, "right": 200, "duration": 3000}
+        ```
 
     - Approcher une main du capteur avant à moins de 150 mm : les roues doivent s'arrêter **avant** les trois secondes, et une ligne de télémétrie doit contenir `"done":true` et `"moving":false` (cette mission envoie elle-même la ligne `done` quand elle arrête les roues).
     - Avec la main toujours proche, essayer `{"left":-150,"right":-150}` : la marche arrière doit rester
