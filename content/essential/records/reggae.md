@@ -1,6 +1,7 @@
 ---
 title: "Essential Reggae Records"
 date: 2024-10-11T12:01:17+02:00
+updatedAt: 2026-12-16T17:36:22Z
 images:
   - "images/reggae/toots_in_the_dark.jpg"
   - "images/reggae/black_uhuru.jpg"
@@ -44,6 +45,60 @@ records:
     youtube_links:
       - name: "Burning Spear - Marcus Garvey"
         url: "https://www.youtube.com/watch?v=oGN3R49-CAE"
+
+  - artist: "The Congos"
+    album: "Heart of the Congos"
+    year: 1977
+    cover: "images/reggae/congos_heart_of_the_congos.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/37159-The-Congos-Heart-Of-The-Congos"
+    youtube_links:
+      - name: "Fisherman"
+        url: "https://www.youtube.com/watch?v=mFTxmDy74LI"
+
+  - artist: "Max Romeo & The Upsetters"
+    album: "War Ina Babylon"
+    year: 1976
+    cover: "images/reggae/max_romeo_war_ina_babylon.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/95726-Max-Romeo-The-Upsetters-War-Ina-Babylon"
+    youtube_links:
+      - name: "Chase the Devil"
+        url: "https://www.youtube.com/watch?v=rsYPeP1XJuM"
+
+  - artist: "Culture"
+    album: "Two Sevens Clash"
+    year: 1977
+    cover: "images/reggae/culture_two_sevens_clash.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/109825-Culture-Two-Sevens-Clash"
+    youtube_links:
+      - name: "Two Sevens Clash"
+        url: "https://www.youtube.com/watch?v=5wUqOEMggi8"
+
+  - artist: "The Gladiators"
+    album: "Trenchtown Mix Up"
+    year: 1976
+    cover: "images/reggae/gladiators_trenchtown_mix_up.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/86879-The-Gladiators-Trenchtown-Mix-Up"
+    youtube_links:
+      - name: "Chatty Chatty Mouth"
+        url: "https://www.youtube.com/watch?v=UPsgtHx4YoQ"
+
+  - artist: "Bob Marley & The Wailers"
+    album: "Babylon by Bus"
+    year: 1978
+    cover: "images/reggae/bob_marley_babylon_by_bus.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/65871-Bob-Marley-The-Wailers-Babylon-By-Bus"
+    youtube_links:
+      - name: "Jammin' (Live)"
+        url: "https://www.youtube.com/watch?v=xu55u_0gmDQ"
+
+  - artist: "U-Roy"
+    album: "Dread in a Babylon"
+    year: 1975
+    cover: "images/reggae/u_roy_dread_in_a_babylon.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/121790-U-Roy-Dread-In-A-Babylon"
+    youtube_links:
+      - name: "Runaway Girl"
+        url: "https://www.youtube.com/watch?v=bIzIxYnoJ2M"
 ---
 
 {{< essential >}}

@@ -1,6 +1,7 @@
 ---
 title: "Essential Trip-Hop Records"
 date: 2025-09-12T06:18:22+02:00
+updatedAt: 2026-12-16T17:36:22Z
 images:
   - "images/trip-hop/nightmares_on_wax_smokers_delight.jpg"
   - "images/trip-hop/dj_shadow_endtroducing.jpg"
@@ -45,10 +46,28 @@ records:
       - name: "Darkroom"
         url: "https://www.youtube.com/watch?v=vutJwvDybuU"
 
+  - artist: "DJ Krush"
+    album: "Meiso"
+    year: 1995
+    cover: "images/trip-hop/dj_krush_meiso.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/45613-DJ-Krush-Meiso"
+    youtube_links:
+      - name: "Meiso (feat. Black Thought & Malik B.)"
+        url: "https://www.youtube.com/watch?v=goF47m7fUYk"
+
+  - artist: "Amon Tobin"
+    album: "Bricolage"
+    year: 1997
+    cover: "images/trip-hop/amon_tobin_bricolage.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/21247-Amon-Tobin-Bricolage"
+    youtube_links:
+      - name: "Stoney Street"
+        url: "https://www.youtube.com/watch?v=hL9EQ3Dm4iw"
+
 ---
 
-{{< essential 0 6 >}}
+{{< essential 0 4 >}}
 
 {{< figure src="../images/trip-hop/sampling.jpg" >}}
 
-{{< essential 6 >}}
+{{< essential 4 >}}

@@ -1,7 +1,7 @@
 ---
 title: "Essential French Rap Records"
 date: 2023-07-30T18:19:12+02:00
-updatedAt: 2024-10-18T09:44:17Z
+updatedAt: 2026-12-16T17:36:22Z
 images:
   - "images/french-rap/la_rumeur_poison_avril.jpg"
   - "images/french-rap/ma_6t_va_cracker.jpg"
@@ -90,6 +90,33 @@ records:
     youtube_links:
       - name: "Les Princes De La Ville"
         url: "https://www.youtube.com/watch?v=F_tTFp3i8Uw"
+
+  - artist: "Lunatic"
+    album: "Mauvais Œil"
+    year: 2000
+    cover: "images/french-rap/lunatic_mauvais_oeil.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/97133-Lunatic-Mauvais-%C5%92il"
+    youtube_links:
+      - name: "La lettre"
+        url: "https://www.youtube.com/watch?v=9crNSLZfYuU"
+
+  - artist: "La Caution"
+    album: "Peines de Maures / Arc-en-ciel pour daltoniens"
+    year: 2005
+    cover: "images/french-rap/la_caution_peines_de_maures.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/323239-La-Caution-Peines-De-Maures-Arc-En-Ciel-Pour-Daltoniens"
+    youtube_links:
+      - name: "Thé à la menthe"
+        url: "https://www.youtube.com/watch?v=akFZtK0GVU4"
+
+  - artist: "Alpha Wann"
+    album: "Une main lave l'autre"
+    year: 2018
+    cover: "images/french-rap/alpha_wann_une_main_lave_l_autre.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/1465552-Alpha-Wann-Une-Main-Lave-LAutre"
+    youtube_links:
+      - name: "Une main lave l'autre"
+        url: "https://www.youtube.com/watch?v=X4rm5qmSkbM"
 ---
 
 {{< essential >}}

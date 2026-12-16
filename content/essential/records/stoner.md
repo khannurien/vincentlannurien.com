@@ -1,7 +1,7 @@
 ---
 title: "Essential Stoner Records"
 date: 2023-07-26T11:38:48+02:00
-updatedAt: 2024-10-10T20:11:43Z
+updatedAt: 2026-12-16T17:36:22Z
 images:
   - "images/stoner/black_sabbath_paranoid.jpg"
   - "images/stoner/colour_haze_all.jpg"
@@ -112,6 +112,15 @@ records:
     youtube_links:
       - name: "Young Men Dead"
         url: "https://www.youtube.com/watch?v=VvKjpGP6P5Y"
+
+  - artist: "Causa Sui"
+    album: "Szabodelico"
+    year: 2020
+    cover: "images/stoner/causa_sui_szabodelico.jpg"
+    url_discogs: "https://www.discogs.com/fr/master/1839799-Causa-Sui-Szabodelico"
+    youtube_links:
+      - name: "Sole Elettrico"
+        url: "https://www.youtube.com/watch?v=1L_7EZJUySk"
 ---
 
 {{< essential 0 6 >}}
