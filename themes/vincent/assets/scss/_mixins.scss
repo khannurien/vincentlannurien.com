@@ -6,6 +6,8 @@
  * so artwork follows the colorscheme instead of being hardcoded.
  */
 
+@use "colors" as *;
+
 /* Background images: the image layer blends down onto the flat $tint. */
 @mixin tint-background($image, $tint: $color-selection, $size: cover, $repeat: no-repeat) {
   background-image: url($image);

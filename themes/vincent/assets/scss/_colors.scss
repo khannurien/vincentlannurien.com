@@ -1,0 +1,26 @@
+/*
+ * Active palette
+ *
+ * Configured once by styles.scss (`@use "colors" with (...)`); every other
+ * module that @uses it gets the same colours.
+ */
+
+@use "sass:map";
+@use "palettes" as *;
+
+$palette-name: "dracula" !default;
+$palette: map.get($palettes, $palette-name) or map.get($palettes, "dracula");
+
+$color-background: map.get($palette, "background");
+$color-current: map.get($palette, "current");
+$color-selection: map.get($palette, "selection");
+$color-foreground: map.get($palette, "foreground");
+$color-comment: map.get($palette, "comment");
+
+$color-cyan: map.get($palette, "cyan");
+$color-green: map.get($palette, "green");
+$color-orange: map.get($palette, "orange");
+$color-pink: map.get($palette, "pink");
+$color-purple: map.get($palette, "purple");
+$color-red: map.get($palette, "red");
+$color-yellow: map.get($palette, "yellow");

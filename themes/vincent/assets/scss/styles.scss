@@ -1,28 +1,9 @@
-@import "palettes";
-
-$palette-name: "{{ .Site.Params.palette | default "dracula" }}" !default;
-$palette: map-get($palettes, $palette-name);
-
-@if $palette == null {
-  $palette: map-get($palettes, "dracula");
-}
-
-$color-background: map-get($palette, "background");
-$color-current: map-get($palette, "current");
-$color-selection: map-get($palette, "selection");
-$color-foreground: map-get($palette, "foreground");
-$color-comment: map-get($palette, "comment");
-
-$color-cyan: map-get($palette, "cyan");
-$color-green: map-get($palette, "green");
-$color-orange: map-get($palette, "orange");
-$color-pink: map-get($palette, "pink");
-$color-purple: map-get($palette, "purple");
-$color-red: map-get($palette, "red");
-$color-yellow: map-get($palette, "yellow");
-
-@import "mixins";
-@import "contrast";
+@use "sass:math";
+@use "colors" as * with (
+  $palette-name: "{{ .Site.Params.palette | default "dracula" }}"
+);
+@use "mixins" as *;
+@use "contrast" as *;
 
 /*
  * Text colours derived from the palette, adjusted to stay readable on the
@@ -775,7 +756,7 @@ $back-to-top-breakpoint: 1120px;
   .page-return {
     right: auto;
     bottom: $back-to-top-bottom;
-    left: calc(50% + #{$content-width / 2} + #{$gutter-gap});
+    left: calc(50% + #{math.div($content-width, 2)} + #{$gutter-gap});
 
     padding: $gutter-row-padding 1rem;
 
